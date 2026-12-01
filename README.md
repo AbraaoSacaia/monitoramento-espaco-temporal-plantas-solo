@@ -222,6 +222,22 @@ O projeto demonstra a aplicação de técnicas clássicas de Visão Computaciona
 
 A abordagem desenvolvida apresenta potencial como ferramenta auxiliar no monitoramento de plantas e solo, sem substituir medições diretas de umidade ou avaliações agronômicas.
 
+## 13. Utilização de Inteligência Artificial Generativa
+
+O projeto contou com o auxílio do ChatGPT, da OpenAI, durante a análise e revisão do código, a resolução de erros, a automatização do carregamento dos dados e a elaboração da documentação técnica.
+
+Em conformidade com as orientações da disciplina, disponibilizamos os seguintes documentos:
+
+- [Declaração de utilização de IAGen e registro dos prompts](USO_IAGEN.md)
+- [Explicação detalhada do código implementado](EXPLICACAO_DO_CODIGO.md)
+
+## 14. Redes neurais e checkpoints
+
+A solução utiliza técnicas clássicas de Visão Computacional e classificação por regras determinísticas.
+
+Não foram utilizadas ou treinadas redes neurais. Portanto, não se aplica a disponibilização de checkpoints de modelos treinados.
+
+
 ---
 
 **Projeto académico — Grupo 23**

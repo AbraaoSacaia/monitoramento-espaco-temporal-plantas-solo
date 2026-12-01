@@ -142,19 +142,35 @@ Os resultados demonstram diferenças entre os tratamentos experimentais do datas
 
 ## 8. Como executar o projeto
 
-O notebook pode ser executado diretamente no Google Colab.
+O projeto possui carregamento automatizado das imagens e do dataset Lettuce diretamente deste repositório GitHub.
+
+Não é necessário baixar ou carregar manualmente os arquivos, nem configurar o Google Drive.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AbraaoSacaia/monitoramento-espaco-temporal-plantas-solo/blob/main/Grupo23_Projeto_visao_computacional.ipynb)
 
-1. Abra o notebook no Google Colab.
-2. Execute a célula de preparação do ambiente.
-3. Carregue as imagens organizadas por momento temporal.
-4. Faça o download do dataset Lettuce através da fonte oficial.
-5. Carregue o arquivo ZIP do dataset com o nome Dataset_Lettuce.zip, conforme indicado no notebook.
-6. Execute as células sequencialmente.
-7. Selecione a planta e ajuste os parâmetros HSV e ROI.
-8. Execute a análise temporal e a classificação por regras.
-9. Analise os gráficos, tabelas, máscaras e alertas gerados.
+### Instruções de execução
+
+1. Clique no botão Open in Colab.
+2. Conecte-se ao ambiente de execução.
+3. Acesse Ambiente de execução → Executar tudo.
+4. As imagens RGB serão carregadas automaticamente do GitHub.
+5. O dataset Lettuce será baixado, extraído e organizado automaticamente.
+6. Selecione a planta e a fotografia desejada.
+7. Confira os parâmetros HSV e a região de interesse (ROI).
+8. Clique em Analisar planta para realizar a comparação temporal.
+9. Selecione uma captura e clique em Comparar fotografias.
+10. Clique em Atualizar alertas para visualizar a classificação final.
+
+### Arquivos de resultados
+
+Os resultados da análise são exportados automaticamente em formato CSV durante a execução do notebook.
+
+- [Características extraídas](Resultados/planta_02/caracteristicas_simplificadas.csv)
+- [Alertas e classificação](Resultados/planta_02/alertas.csv)
+
+O carregamento automático dos dados foi testado no Google Colab, reproduzindo os principais resultados quantitativos da implementação original.
+
+É necessária uma conexão à internet para o carregamento dos dados.
 
 Os arquivos de entrada devem ser carregados novamente quando uma nova sessão do Colab for iniciada.
 

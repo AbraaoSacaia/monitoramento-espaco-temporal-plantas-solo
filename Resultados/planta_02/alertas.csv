@@ -1,0 +1,4 @@
+imagem,proporcao_verde_pct,brilho_solo,distancia,queda_verde_pct,mudanca_solo_pct,classe,alerta_planta,alerta_solo,limiar_verde,limiar_solo
+T0 (1).png,20.256,93.17046333194551,0.0,0.0,0.0,Referência,False,False,15,20
+T1 (1).png,18.043,98.08074322404683,0.02933479878411198,10.925157977883101,5.270210876388031,Normal (sem alerta),False,False,15,20
+T2 (1).png,13.705,107.40801886792453,0.0860752318082015,32.34103475513428,15.281190011102327,Possível estresse hídrico,True,False,15,20
